@@ -4,13 +4,13 @@ namespace App\Controller;
 
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
-use Symfony\Component\Routing\Annotation\Route;
+use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Component\Security\Http\Authentication\AuthenticationUtils;
 
 class SecurityController extends AbstractController
 {
     #[Route(path: '/login/admin', name: 'app_admin_login')]
-    public function adminLogin(AuthenticationUtils $authenticationUtils) :Response
+    public function adminLogin(AuthenticationUtils $authenticationUtils): Response
     {
 
         if ($this->getUser()) {
