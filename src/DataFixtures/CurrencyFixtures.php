@@ -8,14 +8,12 @@ use Doctrine\Persistence\ObjectManager;
 
 class CurrencyFixtures extends Fixture
 {
-
-
-    public function load(ObjectManager $manager)
+    public function load(ObjectManager $manager): void
     {
         $currencyDollar = new Currency();
-        $currencyEuro = new Currency() ;
-        $currencyPound = new Currency() ;
-        $currencyXOF = new Currency() ;
+        $currencyEuro = new Currency();
+        $currencyPound = new Currency();
+        $currencyXOF = new Currency();
 
         $currencyDollar->setCode("USD")->setLabel("Dollar")->setReserve(10000000)->setRate(1);
         $currencyEuro->setCode("USD")->setLabel("Dollar")->setReserve(10000000)->setRate(1.079);

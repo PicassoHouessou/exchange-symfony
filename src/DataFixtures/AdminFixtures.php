@@ -13,7 +13,7 @@ class AdminFixtures extends Fixture
     {
     }
 
-    public function load(ObjectManager $manager)
+    public function load(ObjectManager $manager): void
     {
         $admin2 = new Admin();
         $admin2->setEmail('admin@admin.com');
